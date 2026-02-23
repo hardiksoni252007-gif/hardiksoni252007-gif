@@ -1,16 +1,24 @@
-## Hi there 👋
+👋 Hi, I'm Hardik Soni 
 
-<!--
-**hardiksoni252007-gif/hardiksoni252007-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💡 About Me  
+🎓 Student currently persuing Btech degree in Computer Science Engineering - Artificial Inteligence and Machine Learning (CSE-AIML)  
+💻 Passionate about programming, creating new things from scratch, and always learning something new 
+🎨 Interested in Full stack - Web developement
 
-Here are some ideas to get you started:
+🛠️ Skills  
+Languages: Python, C/C++, HTML, CSS, and JS  
+Tools: UNIX/Linux, Windows CMD, PowerShell  
+Frameworks: Node.js, Express  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 Projects  
+🔧 Created a group website of clg students with html, css and js  
+⚡ Debugging & performance optimization in Python & C++  
+
+🎯 Goals  
+Master command-line utilities across platforms  
+Build submission-ready technical exercises  
+Create consistent, simple design assets  
+
+📫 Connect  
+📧 hardiksoni252007@gmail.com 
+  
