@@ -6,7 +6,7 @@
 🎨 Interested in Full stack - Web developement
 
 🛠️ Skills  
-Languages: Python, C/C++, HTML, CSS, and JS  
+Languages: HTML, CSS, JS, Python, C++, Java   
 Tools: UNIX/Linux, Windows CMD, PowerShell  
 Frameworks: Node.js, Express  
 
